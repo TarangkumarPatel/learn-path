@@ -1,3 +1,7 @@
+# LearnPath
+
+LearnPath is a Django web app for planning and tracking your learning. You can browse curricula and courses, enroll, track lesson and course progress, set learning goals with target dates, and take assessments, all from a personal dashboard.
+
 ## Compilation, Testing, and Deployment Summary
 
 LearnPath is a Django-based web application written in Python, so there is no traditional compilation step. Rather the procedure is simple — install the dependencies and set up the database.
